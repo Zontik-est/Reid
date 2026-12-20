@@ -1,0 +1,19 @@
+{
+  "model_version": "1.0.0",
+  "training_date": "2026-11-15",
+  "model_type": "RandomForestClassifier",
+  "best_params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1,
+    "model__n_estimators": 100
+  },
+  "metrics": {
+    "cv_mean_accuracy": 0.8651500000000001,
+    "test_accuracy": 0.8753,
+    "test_macro_f1": 0.8137363447818542
+  },
+  "training_rows": 40000,
+  "test_rows": 10000,
+  "feature_count": 54,
+  "n_classes": 7
+}
